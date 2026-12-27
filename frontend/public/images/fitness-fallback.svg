@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Fitness image placeholder">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#26332D"/>
+      <stop offset="1" stop-color="#159B65"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.75" stroke-width="18" stroke-linecap="round">
+    <path d="M180 300h440"/>
+    <path d="M180 250v100M620 250v100"/>
+    <path d="M140 270v60M240 270v60M560 270v60M660 270v60"/>
+  </g>
+</svg>

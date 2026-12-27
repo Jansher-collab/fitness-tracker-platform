@@ -1,0 +1,64 @@
+﻿src/features/admin/pages/ChallengeManagementPage.tsx(159,41): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(180,78): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(186,86): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(293,76): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(336,47): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(644,49): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(661,49): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(677,49): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(689,49): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(704,49): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/ChallengeManagementPage.tsx(717,49): error TS2345: Argument of type 'AdminChallengeRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminChallengeRecord'.
+src/features/admin/pages/PaymentManagementPage.tsx(77,32): error TS2345: Argument of type 'AdminPaymentRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminPaymentRecord'.
+src/features/admin/pages/PaymentManagementPage.tsx(101,48): error TS2345: Argument of type 'AdminPaymentRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminPaymentRecord'.
+src/features/admin/pages/PaymentManagementPage.tsx(105,48): error TS2345: Argument of type 'AdminPaymentRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminPaymentRecord'.
+src/features/admin/pages/PaymentManagementPage.tsx(271,51): error TS2345: Argument of type 'AdminPaymentRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminPaymentRecord'.
+src/features/admin/pages/PaymentManagementPage.tsx(366,54): error TS2345: Argument of type 'AdminPaymentRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminPaymentRecord'.
+src/features/admin/pages/PaymentManagementPage.tsx(442,60): error TS2345: Argument of type 'AdminPaymentRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'AdminPaymentRecord'.
+src/features/auth/pages/AdminLoginPage.tsx(44,26): error TS2339: Property 'user' does not exist on type '{}'.
+src/features/auth/pages/AdminLoginPage.tsx(44,41): error TS2339: Property 'tokens' does not exist on type '{}'.
+src/features/auth/pages/TrainerLoginPage.tsx(50,26): error TS2339: Property 'user' does not exist on type '{}'.
+src/features/auth/pages/TrainerLoginPage.tsx(50,41): error TS2339: Property 'tokens' does not exist on type '{}'.
+src/features/auth/pages/UserLoginPage.tsx(69,26): error TS2339: Property 'user' does not exist on type '{}'.
+src/features/auth/pages/UserLoginPage.tsx(69,41): error TS2339: Property 'tokens' does not exist on type '{}'.
+src/features/auth/pages/UserRegistrationPage.tsx(190,33): error TS2339: Property 'tokens' does not exist on type '{}'.
+src/features/auth/pages/UserRegistrationPage.tsx(191,45): error TS2339: Property 'user' does not exist on type '{}'.
+src/features/auth/pages/UserRegistrationPage.tsx(193,28): error TS2339: Property 'user' does not exist on type '{}'.
+src/features/trainer/pages/AppointmentManagementPage.tsx(111,7): error TS2322: Type 'unknown' is not assignable to type 'string | undefined'.
+src/features/trainer/pages/ClientManagementPage.tsx(80,9): error TS2322: Type 'unknown' is not assignable to type 'string | undefined'.
+src/features/trainer/pages/ClientProgressMonitoringPage.tsx(65,9): error TS2322: Type 'unknown' is not assignable to type 'string | undefined'.
+src/features/trainer/pages/DietPlanManagementPage.tsx(92,9): error TS2322: Type 'unknown' is not assignable to type 'string | undefined'.
+src/features/trainer/pages/EarningsPaymentsPage.tsx(53,9): error TS2322: Type 'unknown' is not assignable to type 'string | undefined'.
+src/features/trainer/pages/TrainerDashboardPage.tsx(431,29): error TS2322: Type '{}' is not assignable to type 'ReactNode'.
+src/features/trainer/pages/TrainerProfilePage.tsx(60,39): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'string'.
+src/features/trainer/pages/TrainerProfilePage.tsx(156,62): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'string'.
+src/features/trainer/pages/TrainerSettingsPage.tsx(58,25): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'string'.
+src/features/trainer/pages/TrainerSettingsPage.tsx(172,43): error TS2345: Argument of type 'unknown' is not assignable to parameter of type 'string'.
+src/features/trainer/pages/WorkoutPlanManagementPage.tsx(63,9): error TS2322: Type 'unknown' is not assignable to type 'string | undefined'.
+src/features/user/pages/BodyTransformationPage.tsx(122,19): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'SetStateAction<string>'.
+  Type 'undefined' is not assignable to type 'SetStateAction<string>'.
+src/features/user/pages/BodyTransformationPage.tsx(123,18): error TS2345: Argument of type 'string | undefined' is not assignable to parameter of type 'SetStateAction<string>'.
+  Type 'undefined' is not assignable to type 'SetStateAction<string>'.
+src/features/user/pages/FitnessCommunityPage.tsx(358,21): error TS2322: Type 'unknown' is not assignable to type 'ReactNode'.
+src/features/user/pages/FitnessCommunityPage.tsx(363,21): error TS2322: Type 'unknown' is not assignable to type 'ReactNode'.
+src/features/user/pages/MembershipBillingPage.tsx(327,56): error TS2345: Argument of type 'PaymentRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'PaymentRecord'.
+src/features/user/pages/MembershipBillingPage.tsx(436,52): error TS2345: Argument of type 'PaymentRecord' is not assignable to parameter of type 'Record<string, unknown>'.
+  Index signature for type 'string' is missing in type 'PaymentRecord'.
